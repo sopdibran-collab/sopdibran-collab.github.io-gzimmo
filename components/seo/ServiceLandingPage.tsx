@@ -425,7 +425,7 @@ export function ServiceLandingPage({ landing }: ServiceLandingPageProps) {
 
       <PageMain variant={whyVariant} density={bandDensity}>
         <h2 className={headingClass}>
-          {landing.whyHeading ?? "Pourquoi choisir Gzimmo ?"}
+          {landing.whyHeading ?? "Ce que comprend le passage"}
         </h2>
         <ul className="mt-8 divide-y divide-border border-t-2 border-accent">
           {landing.whyGzimmo.map((item) => (

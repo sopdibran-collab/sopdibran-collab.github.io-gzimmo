@@ -17,8 +17,8 @@ export function ContactInfoCard() {
             {company.phoneDisplay}
           </a>
           <p className="mt-2 text-sm text-muted leading-relaxed">
-            Appelez pour un devis sur mesure : vous expliquez la situation, nous
-            établissons le tarif ensemble.
+            Appelez pour un devis gratuit. Vous expliquez le logement ou le
+            chantier, nous indiquons le tarif. Le tarif convenu est le tarif final.
           </p>
         </div>
         <div>

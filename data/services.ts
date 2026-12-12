@@ -23,17 +23,17 @@ export const services: Service[] = [
     title: "Nettoyage d'appartements",
     shortTitle: "Nettoyage d'appartements",
     description:
-      "Nettoyage complet d'appartements pour particuliers et régies.",
+      "Appartements, pièce par pièce : séjour, chambres, cuisine, sanitaires. Particuliers et régies.",
     intro:
-      "Des appartements remis en ordre avec précision — surfaces, sols et détails traités avec soin.",
+      "Remise en ordre ou entretien : sols, cuisine, sanitaires et surfaces. Vitres intérieures sur demande.",
     benefits: [
-      "Approche minutieuse pièce par pièce",
-      "Produits professionnels adaptés",
-      "Résultat visible dès la première visite",
+      "Séjour, chambres, cuisine et sanitaires",
+      "Produits fournis : parquet, carrelage, inox, verre",
+      "Devis avant le passage",
     ],
     image: {
       src: "/images/services/nettoyage-appartements.webp",
-      alt: "Nettoyage d'appartement soigné",
+      alt: "Nettoyage d'un appartement",
       width: 1500,
       height: 1000,
       objectPosition: "center 45%",
@@ -45,13 +45,13 @@ export const services: Service[] = [
     title: "Nettoyage de maisons",
     shortTitle: "Nettoyage de maisons",
     description:
-      "Nettoyage de maisons individuelles, du rez-de-chaussée aux espaces de vie.",
+      "Maisons : pièces de vie, escaliers, cuisine, sanitaires. Caves et terrasses si elles sont au devis.",
     intro:
-      "Un service complet pour des intérieurs qui respirent la clarté et le calme.",
+      "Le devis liste les pièces et les niveaux. Produits selon le sol : parquet, pierre ou carrelage.",
     benefits: [
-      "Prise en charge de tous les volumes",
-      "Attention particulière aux matériaux",
-      "Équipe expérimentée et fiable",
+      "Pièces et niveaux inscrits au devis",
+      "Parquet, pierre ou carrelage, selon le sol",
+      "Caves et terrasses si elles sont au devis",
     ],
     image: {
       src: "/images/services/nettoyage-maisons.webp",
@@ -71,9 +71,9 @@ export const services: Service[] = [
     intro:
       "Après rénovation ou fin de chantier, le lieu est prêt à être habité ou livré.",
     benefits: [
-      "Élimination des poussières fines",
-      "Vitres, sols et surfaces traités",
-      "Intervention rapide après travaux",
+      "Poussière fine, laitance, sols et vitres",
+      "Vitres, sols et surfaces",
+      "Devis sous 24 h",
     ],
     image: {
       src: "/images/services/nettoyage-apres-chantier.webp",
@@ -89,13 +89,13 @@ export const services: Service[] = [
     title: "Nettoyage fin de bail",
     shortTitle: "Nettoyage fin de bail",
     description:
-      "Nettoyage de fin de bail conforme aux régies : état des lieux, remise des clés, devis et garantie de reprise.",
+      "Fin de bail : état des lieux et remise des clés. Si la régie refuse un point, nous revenons sans frais.",
     intro:
-      "Vous avez un déménagement à gérer ? Laissez-nous nous occuper du nettoyage de fin de bail — conforme aux régies, sans stress à l'état des lieux.",
+      "Checklist de la régie, état des lieux, remise des clés. Devis avant le passage.",
     benefits: [
-      "Checklist rigoureuse",
-      "Respect des standards de restitution",
-      "Devis clair avant intervention",
+      "Checklist de la régie",
+      "Retour sans frais si un point est refusé",
+      "Devis avant le passage",
     ],
     image: {
       src: "/images/services/nettoyage-fin-de-bail.webp",
@@ -113,7 +113,7 @@ export const services: Service[] = [
     description:
       "Nettoyage de bureaux et de locaux d'entreprise.",
     intro:
-      "Des espaces de travail propres, silencieux dans leur exécution, précis dans le résultat.",
+      "Bureaux, commerces et cabinets. Fréquence et horaires dans le devis.",
     benefits: [
       "Bureaux, commerces et cabinets",
       "Réponse sous 24 h",
@@ -132,17 +132,17 @@ export const services: Service[] = [
     title: "Nettoyage de vitres",
     shortTitle: "Nettoyage de vitres",
     description:
-      "Nettoyage de vitres intérieures et extérieures pour particuliers et professionnels.",
+      "Vitres intérieures et extérieures accessibles, cadres et rebords. La hauteur se confirme au devis.",
     intro:
-      "Des vitres impeccables, sans traces — la lumière retrouve toute sa place.",
+      "Vitres accessibles, intérieur et extérieur. Cadres et rebords. Hauteur confirmée au devis.",
     benefits: [
-      "Techniques professionnelles sans rayures",
-      "Accès sécurisé en hauteur",
-      "Résultat net et durable",
+      "Vitres intérieures et extérieures accessibles",
+      "Cadres, rebords et baies vitrées",
+      "Hauteur selon la configuration, au devis",
     ],
     image: {
       src: "/images/services/nettoyage-vitres.webp",
-      alt: "Nettoyage de vitres sans traces",
+      alt: "Lavage de vitres",
       width: 1500,
       height: 1000,
       objectPosition: "center 45%",
@@ -154,13 +154,13 @@ export const services: Service[] = [
     title: "Services de conciergerie",
     shortTitle: "Conciergerie",
     description:
-      "Conciergerie pour régies et immeubles en Fribourg et Vaud — parties communes, coordination et réactivité.",
+      "Parties communes pour régies et PPE à Fribourg et en Vaud. Fréquence et prestations dans le contrat.",
     intro:
-      "Un interlocuteur de confiance pour vos immeubles : entretien des espaces communs, coordination des prestataires et suivi au quotidien.",
+      "Cages d'escalier, halls et locaux partagés. Ce qui est fait, et à quelle fréquence, est écrit dans le contrat.",
     benefits: [
-      "Point de contact unique pour la régie",
-      "Entretien régulier des parties communes",
-      "Réactivité et discrétion sur site",
+      "Halls, cages d'escalier, locaux partagés",
+      "Fréquence et consignes dans le contrat",
+      "Réponse sous 24 h",
     ],
     image: {
       src: "/images/services/entretien-locaux.webp",

@@ -17,7 +17,7 @@ export function ServiceList({ showIntro = true }: { showIntro?: boolean }) {
           </p>
         ) : (
           <p className="mt-4 max-w-xl text-muted leading-relaxed">
-            Fins de bail, régies, chantiers, bureaux — chaque prestation avec la même exigence.
+            Fin de bail, régies, chantiers et bureaux.
           </p>
         )}
       </FadeIn>

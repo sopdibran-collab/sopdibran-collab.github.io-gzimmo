@@ -42,7 +42,7 @@ export default function FaqPage() {
           onDark
           badge="FAQ"
           title="Questions fréquentes sur le nettoyage"
-          description="Tarifs, zone d'intervention, prestations et délais — des réponses claires pour préparer votre demande de devis."
+          description="Tarifs, zone, prestations et délais. Devis gratuit, réponse sous 24 h."
         >
           <ConversionCta />
         </PageIntro>

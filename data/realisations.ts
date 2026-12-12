@@ -21,9 +21,9 @@ export const realisations: Realisation[] = [
     problem:
       "Bureaux de 800 m² nécessitant un entretien hebdomadaire en dehors des heures d'activité.",
     result:
-      "Environnement de travail impeccable, sans perturbation des équipes. Intervention en soirée, résultat constant.",
+      "Passage le soir, une fois par semaine. Sols, sanitaires et espaces communs.",
     description:
-      "Intervention hebdomadaire en dehors des heures de bureau. Sols, sanitaires et espaces communs maintenus à un niveau constant.",
+      "Passage chaque semaine, le soir, hors des heures de bureau. Sols, sanitaires et espaces communs.",
     image: "/images/realisations/bureaux.jpg",
   },
   {
@@ -33,11 +33,11 @@ export const realisations: Realisation[] = [
     location: "Fribourg",
     clientType: "Régie immobilière",
     problem:
-      "Appartement 4.5 pièces en fin de bail, exigences strictes de la régie pour l'état des lieux.",
+      "Appartement 4.5 pièces en fin de bail. Checklist de la régie pour l'état des lieux.",
     result:
-      "État des lieux validé du premier coup. Locataire libéré sans retenue sur la garantie.",
+      "État des lieux validé du premier coup. Pas de retenue sur la garantie locative.",
     description:
-      "Appartement 4.5 pièces remis aux standards de la régie. Cuisines, sanitaires et surfaces vitrées traités en profondeur.",
+      "Appartement 4.5 pièces. Cuisine, sanitaires et vitres.",
     image: "/images/realisations/fin-de-bail.jpg",
   },
   {
@@ -49,9 +49,9 @@ export const realisations: Realisation[] = [
     problem:
       "Remise en état complète après rénovation d'un immeuble, poussières fines sur toutes les surfaces.",
     result:
-      "Livraison dans les délais. Surfaces prêtes à être habitées, sans résidu de chantier.",
+      "Livraison dans les délais convenus. Poussières de chantier retirées.",
     description:
-      "Élimination des poussières de construction et remise en état complète avant livraison au propriétaire.",
+      "Poussières de construction retirées avant livraison au propriétaire.",
     image: "/images/realisations/salle-de-bain.jpg",
   },
   {
@@ -60,10 +60,8 @@ export const realisations: Realisation[] = [
     service: "Nettoyage de vitres",
     location: "Romont",
     clientType: "Commerce",
-    problem:
-      "Vitrines de centre-ville encrassées par la pollution et les intempéries, image de marque impactée.",
-    result:
-      "Vitrines impeccables, visibilité retrouvée. Intervention régulière planifiée.",
+    problem: "Vitrines de centre-ville encrassées.",
+    result: "Vitrines lavées, intérieur et extérieur. Passage régulier.",
     description:
       "Nettoyage intérieur et extérieur de surfaces vitrées pour un commerce en centre-ville.",
   },

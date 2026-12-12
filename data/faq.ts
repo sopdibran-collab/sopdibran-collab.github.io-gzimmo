@@ -41,27 +41,27 @@ export const faqCategoryMeta: {
   {
     id: "tarifs",
     title: "Tarifs & devis",
-    description: "Coûts, devis gratuit et transparence avant intervention.",
+    description: "Devis gratuit. Le tarif convenu est le tarif final.",
   },
   {
     id: "zone",
     title: "Zone d'intervention",
-    description: "Où nous intervenons et pour quels types de clients.",
+    description: "Fribourg et Vaud. Ailleurs en Suisse romande, nous disons si nous pouvons venir.",
   },
   {
     id: "prestations",
     title: "Types de prestations",
-    description: "Services proposés, produits et modalités d'intervention.",
+    description: "Fin de bail, après chantier, bureaux, logements, vitres, conciergerie.",
   },
   {
     id: "delais",
     title: "Délais & organisation",
-    description: "Réactivité, planification et durée des interventions.",
+    description: "Réponse sous 24 h. La date du passage est dans le devis.",
   },
   {
     id: "qualite",
     title: "Qualité & assurances",
-    description: "Professionnalisme, sécurité et contact.",
+    description: "Garantie de remise de bail, et assurance pour les interventions chez le client.",
   },
 ];
 
@@ -129,7 +129,7 @@ export const faqItems: FaqItem[] = [
     category: "prestations",
     question: "Fournissez-vous les produits de nettoyage ?",
     answer:
-      "Oui. Nous apportons des produits professionnels adaptés à chaque surface : parquet, carrelage, inox, verre.",
+      "Oui. Nous apportons les produits : parquet, carrelage, inox et verre.",
   },
   {
     id: "delai-intervention",

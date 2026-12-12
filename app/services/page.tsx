@@ -27,7 +27,7 @@ const prioritySlugs = [
 const reassurance = [
   {
     title: "Devis sous 24 h",
-    text: "Réponse claire et chiffrée — sans engagement, avant toute intervention.",
+    text: "Réponse chiffrée, sans engagement, avant le passage.",
   },
   {
     title: "Fribourg et Vaud",
@@ -61,7 +61,7 @@ export default function ServicesPage() {
           onDark
           badge="Services"
           title="Services de nettoyage à Fribourg et Vaud"
-          description="Chaque intervention est planifiée avec soin — du nettoyage régulier aux remises en état ponctuelles."
+          description="Fin de bail, après chantier, bureaux, appartements, maisons, vitres et conciergerie."
         >
           <div className="flex flex-col gap-4 sm:gap-5">
             <ConversionCta devisLabel="Demander un devis" />
@@ -79,7 +79,7 @@ export default function ServicesPage() {
           slugs={[...prioritySlugs]}
           badge="Prioritaires"
           title="Les demandes les plus fréquentes"
-          description="Fin de bail, après chantier et entretien de locaux — les trois prestations qui structurent notre activité."
+          description="Fin de bail, après chantier et bureaux."
         />
       </PageMain>
 
@@ -87,7 +87,7 @@ export default function ServicesPage() {
         <ServiceCardGrid
           badge="Catalogue"
           title="Toutes les prestations"
-          description="Chaque service mène à une page dédiée : périmètre, bénéfices et demande de devis."
+          description="Chaque prestation a sa page : ce que le passage comprend, et le devis."
         />
       </PageMain>
 

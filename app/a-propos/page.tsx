@@ -40,16 +40,16 @@ export const metadata = createMetadata({
 
 const values = [
   {
-    title: "Précision",
-    text: "Chaque surface est traitée avec méthode. Pas de raccourci, pas de compromis sur la finition.",
+    title: "Devis avant le passage",
+    text: "Le devis est gratuit. Le tarif convenu est le tarif final. La date du passage y figure.",
   },
   {
-    title: "Discrétion",
-    text: "Nous intervenons avec efficacité et respect de vos espaces, horaires et contraintes.",
+    title: "Produits fournis",
+    text: "Parquet, carrelage, inox et verre. Vous n'avez rien à apporter.",
   },
   {
-    title: "Fiabilité",
-    text: "Nous travaillons pour des particuliers, des régies et des entreprises dans les cantons de Fribourg et de Vaud.",
+    title: "Fin de bail",
+    text: "Si la régie refuse un point, nous revenons sans frais. Cette garantie ne couvre pas le nettoyage après chantier.",
   },
 ];
 
@@ -79,7 +79,7 @@ export default function AboutPage() {
           onDark
           badge="À propos"
           title="Gzimmo, entreprise de nettoyage à Romont"
-          description={`${company.name} accompagne particuliers et professionnels dans les cantons de Fribourg et de Vaud. Basée à ${company.address.city} (${company.address.region}), ${teamExperienceLabel().toLowerCase()}, avec rigueur, discrétion et le souci du détail. Réponse sous 24 h.`}
+          description={`${company.name} nettoie pour des particuliers, des régies et des entreprises dans les cantons de Fribourg et de Vaud. Siège à ${company.address.city} (${company.address.region}). ${teamExperienceLabel()}. Réponse sous 24 h.`}
         />
       </PageHero>
 

@@ -54,7 +54,7 @@ export default function ZonesPage() {
         <Breadcrumb items={[{ label: "Accueil", href: "/" }, { label: "Zones" }]} />
         <PageIntro
           onDark
-          title="Entreprise de nettoyage en Suisse romande"
+          title="Zones de nettoyage à Fribourg et en Vaud"
           description="Nous intervenons dans les cantons de Fribourg et de Vaud. Cherchez votre commune dans la liste ci-dessous."
         />
       </PageHero>

@@ -61,7 +61,7 @@ export default async function ContactPage({
           onDark
           badge="Contact"
           title="Devis de nettoyage à Romont"
-          description="Appelez-nous ou envoyez le formulaire — un échange suffit pour un devis sur mesure, sans engagement. Réponse sous 24 h."
+          description="Appelez ou envoyez le formulaire. Devis gratuit, sans engagement. Réponse sous 24 h."
         >
           <ConversionCta
             className="flex-row [&_a]:w-auto max-lg:mb-16"

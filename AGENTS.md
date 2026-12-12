@@ -45,3 +45,9 @@ Chaque agent termine son travail avec :
 
 ## 6. Gestion des désaccords
 Si les agents proposent des solutions différentes, ne pas appliquer les deux. Présenter les options, leurs avantages, leurs risques et les preuves disponibles. Le propriétaire tranche avant toute modification conflictuelle.
+
+## 7. Règle éditoriale
+
+- Ne jamais inventer, compléter ou réécrire une phrase lorsque le texte final est fourni dans un prompt.
+- Interdiction absolue des clichés IA (« Un seul interlocuteur du début à la fin », « accompagnement sur mesure », « savoir-faire reconnu », « solutions adaptées à vos besoins », « excellence », « sérénité », tournures « pas seulement X, mais aussi Y », tirets cadratins abusifs, symétrie artificielle des cartes).
+- Aucun fait inventé sur l'entreprise (horaires, garanties, chiffres ou certifications non présents dans le repo).

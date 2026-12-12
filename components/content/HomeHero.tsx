@@ -29,7 +29,7 @@ export function HomeHero() {
             Entreprise de nettoyage à Fribourg et dans le canton de Vaud
           </h1>
           <p className="mt-5 max-w-[60ch] text-lead text-white">
-            Basés à Romont, nous intervenons dans toute la Suisse romande.
+            Basés à Romont. Cantons de Fribourg et de Vaud.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">

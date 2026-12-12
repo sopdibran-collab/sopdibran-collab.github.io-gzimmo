@@ -12,7 +12,7 @@ export const aboutIdentityParagraphs = [
 
 export const aboutValuesTitle = "Notre façon de travailler";
 
-export const aboutServicesTitle = "Les huit prestations";
+export const aboutServicesTitle = "Les prestations";
 
 export const aboutServicesLead =
   "Chaque prestation a sa page, où vous trouverez ce qu'elle comprend et à qui elle s'adresse, et d'où vous pouvez demander un devis. Le nettoyage de fin de bail, le nettoyage après chantier et l'entretien de locaux font partie de cette liste.";

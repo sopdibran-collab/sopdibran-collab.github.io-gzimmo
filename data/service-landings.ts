@@ -55,19 +55,19 @@ export type ServiceLanding = {
 
 const sharedWhy = [
   {
-    title: "Produits professionnels fournis",
+    title: "Produits fournis",
     description:
-      "Gzimmo fournit l'ensemble des produits, exclusivement professionnels, adaptés à chaque type de surface et de matériau.",
+      "Nous apportons les produits : parquet, carrelage, inox et verre. Vous n'avez rien à fournir.",
   },
   {
-    title: "Réactivité",
+    title: "Siège à Romont",
     description:
-      "Basés Route de Raboud 8 à Romont, nous intervenons dans les cantons de Fribourg et de Vaud. Devis sous 24 h.",
+      "Route de Raboud 8, 1680 Romont. Cantons de Fribourg et de Vaud. Devis sous 24 h.",
   },
   {
-    title: "Devis transparent avant intervention",
+    title: "Devis avant le passage",
     description:
-      "Chaque prestation fait l'objet d'un devis détaillé et gratuit, sous 24 h. Le tarif convenu est le tarif final.",
+      "Devis gratuit sous 24 h. Le tarif convenu est le tarif final.",
   },
 ];
 
@@ -78,7 +78,7 @@ export const serviceLandings: ServiceLanding[] = [
     slug: "nettoyage-fin-de-bail",
     h1: "Nettoyage fin de bail avec garantie d'état des lieux",
     subtitle:
-      "Appelez-nous, expliquez le logement et la date de remise des clés : devis gratuit, sur mesure, garantie d'état des lieux auprès de votre régie.",
+      "Appelez, indiquez le logement et la date de remise des clés. Devis gratuit. Si la régie refuse un point, nous revenons sans frais.",
     metaTitle: "Nettoyage fin de bail | Garantie d'état des lieux — Gzimmo",
     metaDescription:
       "Nettoyage fin de bail Gzimmo : devis gratuit, garantie d'état des lieux et remise des clés. Fribourg et Vaud. 076 214 23 42.",
@@ -89,7 +89,7 @@ export const serviceLandings: ServiceLanding[] = [
     useFinDeBailFaq: true,
     preferCallCta: false,
     audienceHeading: "Locataires, régies et propriétaires",
-    whyHeading: "Pourquoi les régies valident nos fins de bail",
+    whyHeading: "Fin de bail : checklist et devis",
     faqHeading: "Prix, devis et garantie de remise de bail",
     schemaServiceTypes: [
       "Nettoyage fin de bail",
@@ -98,11 +98,11 @@ export const serviceLandings: ServiceLanding[] = [
       "Remise d'appartement",
     ],
     intro:
-      "Vous déménagez à Fribourg, en Vaud ? Confiez-nous le nettoyage de fin de bail : checklist régie, état des lieux, remise des clés. Gzimmo Sàrl est à Romont. Les pages de Romont, Fribourg, Bulle et Lausanne précisent les communes desservies.",
+      "Nettoyage de fin de bail à Fribourg et en Vaud : checklist de la régie, état des lieux, remise des clés. Gzimmo Sàrl est à Romont. Les pages de Romont, Fribourg, Bulle et Lausanne précisent les communes desservies.",
     sections: [
       {
         title: "Prix d'un nettoyage de fin de bail : un devis après l'échange",
-        body: "Le prix dépend de la surface, de l'état du logement et de ce que votre régie exige à l'état des lieux, pas d'un forfait unique en ligne. Appelez-nous : vous décrivez la situation, nous établissons un devis gratuit et détaillé. Le tarif convenu est le tarif final, avant la remise des clés.",
+        body: "Le prix dépend de la surface, de l'état du logement et de ce que la régie exige à l'état des lieux. Il n'y a pas de forfait affiché en ligne. Appelez : vous décrivez le logement, nous établissons un devis gratuit. Le tarif convenu est le tarif final.",
       },
       {
         title: "Pour les régies : checklist, état des lieux, remise des clés",
@@ -113,12 +113,12 @@ export const serviceLandings: ServiceLanding[] = [
       {
         profile: "Locataires",
         situation:
-          "Vous quittez un appartement ou une maison et souhaitez récupérer votre garantie sans stress.",
+          "Vous quittez un appartement ou une maison. La date d'état des lieux est fixée.",
       },
       {
         profile: "Régies immobilières",
         situation:
-          "Vous gérez un parc locatif et avez besoin d'un prestataire fiable, réactif et conforme à vos standards.",
+          "Vous faites sortir un locataire ou remettre un logement en location.",
       },
       {
         profile: "Propriétaires",
@@ -132,18 +132,18 @@ export const serviceLandings: ServiceLanding[] = [
     guarantee: {
       title: "Garantie de remise de bail",
       paragraphs: [
-        "Le nettoyage de fin de bail en Suisse requiert une rigueur absolue. Les régies immobilières appliquent des standards de restitution stricts : un oubli sur les joints de salle de bain, un four mal dégraissé ou des vitres laissées avec des traces peut entraîner une retenue sur la garantie locative.",
-        "Gzimmo connaît ces exigences. Nous travaillons avec des régies dans les cantons de Fribourg et de Vaud. Checklist adaptée, devis clair avant intervention.",
-        "Si un point n'est pas conforme aux attentes de la régie, nous intervenons à nouveau sans frais supplémentaires dans le cadre de notre garantie de remise de bail.",
+        "Si la régie refuse un point à l'état des lieux, nous revenons sans frais. Cette garantie concerne le nettoyage de fin de bail, pas le nettoyage après chantier.",
+        "Points souvent relevés : joints de carrelage, four, plaques, hotte, vitres, traces au sol.",
+        "Nous travaillons pour des locataires et des régies dans les cantons de Fribourg et de Vaud. Le devis est établi avant le passage.",
       ],
     },
     process: {
       title: "Checklist de remise de bail (état des lieux)",
       items: [
-        "Nettoyage minutieux et détartrage des sanitaires et salles de bain (joints, robinetterie, parois de douche).",
-        "Dégraissage en profondeur des cuisines, fours, plaques de cuisson et hottes.",
+        "Sanitaires et salles de bain : joints, robinetterie, parois de douche, détartrage.",
+        "Dégraissage des cuisines, fours, plaques de cuisson et hottes.",
         "Lessivage des sols, plinthes et murs selon les matériaux (carrelage, parquet, stratifié).",
-        "Nettoyage des vitres intérieures et extérieures sans rayures.",
+        "Vitres intérieures et extérieures accessibles.",
         "Dépoussiérage des radiateurs, prises, interrupteurs et plinthes électriques.",
         "Nettoyage des placards intérieurs et extérieurs, des portes et chambranles.",
         "Aspiration et lavage des surfaces en hauteur (luminaires, corniches).",
@@ -152,9 +152,9 @@ export const serviceLandings: ServiceLanding[] = [
     },
     whyGzimmo: [
       {
-        title: "Expertise des régies immobilières",
+        title: "Checklist de la régie",
         description:
-          "Nous connaissons les standards de restitution des régies fribourgeoises, vaudoises. Pas de mauvaise surprise à l'état des lieux.",
+          "Joints, four, vitres : nous suivons les points de la régie. Le devis est établi avant le passage.",
       },
       ...sharedWhy,
     ],
@@ -178,7 +178,7 @@ export const serviceLandings: ServiceLanding[] = [
       "Poussière fine, voile de ciment, traces de peinture : nous remettons le lieu en état pour que vous puissiez emménager ou livrer.",
     metaTitle: "Nettoyage après rénovation et chantier | Gzimmo",
     metaDescription:
-      "Devis gratuit sous 24 h pour retirer la poussière fine après rénovation ou chantier. Gzimmo, Romont — Fribourg et Vaud.",
+      "Devis gratuit sous 24 h pour retirer la poussière fine après rénovation ou chantier. Gzimmo, Romont. Fribourg et Vaud.",
     absoluteTitle: true,
     heroCtaLabel: "Demander un devis gratuit",
     preferCallCta: false,
@@ -186,7 +186,7 @@ export const serviceLandings: ServiceLanding[] = [
     processBeforeAudience: true,
     visualRhythm: true,
     audienceHeading: "Particuliers, promoteurs et régies",
-    whyHeading: "Pourquoi Gzimmo",
+    whyHeading: "Après chantier",
     faqHeading: "Questions fréquentes",
     inclusionHeading: "Checklist d'intervention : ce qui est inclus",
     zonesHeading: "Zones d'intervention",
@@ -200,7 +200,7 @@ export const serviceLandings: ServiceLanding[] = [
       "Nettoyage de fin de chantier",
     ],
     intro:
-      "Le devis est gratuit et clair sous 24 h. Nous intervenons dans les cantons de Fribourg et de Vaud. Téléphone : 076 214 23 42.",
+      "Devis gratuit sous 24 h. Cantons de Fribourg et de Vaud. Téléphone : 076 214 23 42.",
     relatedNote: {
       text: "Travaux dans un logement loué, puis état des lieux de sortie : la checklist régie est une autre prestation.",
       linkLabel: "Nettoyage de fin de bail",
@@ -313,9 +313,9 @@ export const serviceLandings: ServiceLanding[] = [
           "Le passage vise les endroits où le plâtre, la peinture et la coupe restent : radiateurs, prises, joints, placards, aérations.",
       },
       {
-        title: "Avis Google après rénovation",
+        title: "Avis Google",
         description:
-          "Des clients ont décrit sur Google le résultat après rénovation et fin de chantier : lieu prêt à être utilisé, détails soignés.",
+          "Deux avis Google portent sur un nettoyage après rénovation et un fin de chantier. Les textes sont sur la page Avis.",
       },
       {
         title: "Date de réception",
@@ -323,9 +323,9 @@ export const serviceLandings: ServiceLanding[] = [
           "Le passage se cale sur la livraison ou l'état des lieux, lorsque la date est connue et que le planning le permet.",
       },
       {
-        title: "Produits professionnels fournis",
+        title: "Produits fournis",
         description:
-          "Gzimmo amène les produits, choisis selon le matériau. Vous n'avez rien à fournir.",
+          "Nous apportons les produits : carrelage, parquet, verre, sanitaires. Vous n'avez rien à fournir.",
       },
     ],
     faqs: [
@@ -363,7 +363,7 @@ export const serviceLandings: ServiceLanding[] = [
         "produits-apres-chantier",
         "prestations",
         "Fournissez-vous les produits professionnels ?",
-        "Oui. Gzimmo amène les produits, exclusivement professionnels, choisis selon les surfaces : carrelage, parquet, verre, sanitaires. Vous n'avez rien à fournir.",
+        "Oui. Nous apportons les produits : carrelage, parquet, verre, sanitaires. Vous n'avez rien à fournir.",
       ),
       faq(
         "garantie-vs-chantier",
@@ -395,20 +395,21 @@ export const serviceLandings: ServiceLanding[] = [
     proofLink: {
       label: "Réalisation à Morges",
       href: "/realisations",
-      detail: "Promoteur — poussières fines après rénovation d'un immeuble, livraison dans les délais.",
+      detail: "Promoteur. Poussières fines après rénovation d'un immeuble. Livraison dans les délais convenus.",
     },
   },
   {
     slug: "nettoyage-bureaux",
     h1: "Nettoyage de bureaux et locaux d'entreprise à Fribourg",
+    whyHeading: "Devis, produits, zone",
     subtitle:
-      "Entretien régulier de bureaux, commerces et locaux d'entreprise à Fribourg, à Bulle, dans le canton de Vaud et en Suisse romande.",
+      "Entretien de bureaux, commerces et locaux à Fribourg, à Bulle et dans le canton de Vaud.",
     metaTitle: "Nettoyage de bureaux à Fribourg et Bulle | Gzimmo",
     metaDescription:
       "Nettoyage de bureaux et locaux d'entreprise à Fribourg, Bulle et dans le canton de Vaud. Plus de 15 ans d'expérience. Réponse sous 24 h.",
     absoluteTitle: true,
     intro:
-      "Vous cherchez une entreprise pour le nettoyage de vos bureaux ou de vos locaux d'entreprise à Fribourg ou à Bulle ? Gzimmo entretient les espaces de travail, les commerces et les cabinets, avec des passages planifiés selon votre activité. Nous travaillons surtout dans les cantons de Fribourg et de Vaud, et dans toute la Suisse romande.",
+      "Bureaux, commerces et cabinets à Fribourg, à Bulle et dans le canton de Vaud. Les passages et les horaires sont dans le devis. Pour une autre commune de Suisse romande, nous disons si nous pouvons venir.",
     forWho: [
       { profile: "PME et entreprises", situation: "Vous voulez un entretien régulier de vos bureaux sans organiser vous-même le nettoyage." },
       { profile: "Commerces", situation: "Vous accueillez du public et voulez des locaux propres pour vos clients." },
@@ -437,8 +438,8 @@ export const serviceLandings: ServiceLanding[] = [
         description: "À votre demande de devis.",
       },
       {
-        title: "Fribourg, Vaud et Suisse romande",
-        description: "Nous intervenons notamment à Fribourg et à Bulle.",
+        title: "Fribourg et Vaud",
+        description: "Notamment à Fribourg et à Bulle. Pour une autre commune, nous disons si nous pouvons venir.",
       },
     ],
     faqs: [
@@ -452,7 +453,7 @@ export const serviceLandings: ServiceLanding[] = [
         "bureaux-zone",
         "zone",
         "Intervenez-vous à Fribourg et à Bulle ?",
-        "Oui. Nous travaillons surtout dans les cantons de Fribourg et de Vaud, notamment à Fribourg et à Bulle, et dans toute la Suisse romande.",
+        "Oui, à Fribourg, à Bulle et dans le canton de Vaud. Pour une autre commune de Suisse romande, nous disons si nous pouvons venir.",
       ),
       ...getFaqsByIds(["devis-gratuit"]),
     ],
@@ -467,20 +468,21 @@ export const serviceLandings: ServiceLanding[] = [
   {
     slug: "nettoyage-appartements",
     h1: "Nettoyage d'appartements à Fribourg et Vaud",
+    whyHeading: "Devis, produits, zone",
     subtitle:
-      "Un nettoyage complet et minutieux, pièce par pièce — pour particuliers et régies qui exigent un résultat visible.",
+      "Pièce par pièce : séjour, chambres, cuisine, sanitaires. Pour un état des lieux, voir le nettoyage de fin de bail.",
     metaTitle: "Nettoyage d'appartements | Gzimmo",
     metaDescription:
       "Nettoyage d'appartements pour particuliers et régies, basée à Romont. Fribourg et Vaud. Devis gratuit. 076 214 23 42.",
     intro:
-      "Que ce soit pour une remise en état ponctuelle ou un entretien approfondi, Gzimmo traite chaque pièce avec méthode : sols, sanitaires, cuisine, surfaces et détails.",
+      "Remise en ordre ponctuelle ou entretien : sols, sanitaires, cuisine, surfaces. Vitres intérieures sur demande.",
     relatedNote: {
       text: "Vous quittez un logement et avez besoin d'une remise en état pour l'état des lieux ? Consultez notre service de",
       linkLabel: "nettoyage fin de bail",
       href: "/nettoyage-fin-de-bail",
     },
     forWho: [
-      { profile: "Particuliers", situation: "Vous souhaitez un appartement remis en ordre sans y consacrer vos week-ends." },
+      { profile: "Particuliers", situation: "Vous voulez un passage pour remettre l'appartement en ordre." },
       { profile: "Régies", situation: "Vous mandatez des nettoyages entre deux locataires." },
       { profile: "Propriétaires", situation: "Vous préparez un bien avant mise en location." },
     ],
@@ -542,16 +544,17 @@ export const serviceLandings: ServiceLanding[] = [
   {
     slug: "nettoyage-maisons",
     h1: "Nettoyage de maisons à Fribourg et Vaud",
+    whyHeading: "Devis, produits, zone",
     subtitle:
-      "Un service complet pour des intérieurs qui respirent la clarté — du rez-de-chaussée aux espaces de vie.",
+      "Pièces de vie, escaliers, cuisine et sanitaires. Caves et terrasses si elles sont au devis.",
     metaTitle: "Nettoyage de maisons | Gzimmo, Romont",
     metaDescription:
       "Nettoyage de maisons, depuis le siège de Romont. Fribourg et Vaud. Devis gratuit. Gzimmo, 076 214 23 42.",
     intro:
-      "Les maisons demandent une approche adaptée aux volumes, aux matériaux et aux espaces spécifiques (escaliers, caves, terrasses). Gzimmo prend en charge l'ensemble avec la même exigence de finition.",
+      "Le devis liste les pièces et les niveaux. Produits selon le sol : parquet, pierre ou carrelage. Caves et terrasses seulement si elles figurent au devis.",
     forWho: [
       { profile: "Propriétaires", situation: "Vous souhaitez un grand nettoyage saisonnier ou avant une vente." },
-      { profile: "Familles", situation: "Vous manquez de temps pour entretenir tous les volumes de la maison." },
+      { profile: "Familles", situation: "Entretien de la maison : pièces de vie, escaliers, cuisine et sanitaires." },
       { profile: "Régies", situation: "Vous gérez des maisons locatives nécessitant un entretien ponctuel." },
     ],
     process: {
@@ -560,8 +563,8 @@ export const serviceLandings: ServiceLanding[] = [
         "Tous les niveaux et pièces de vie.",
         "Sols, escaliers et paliers.",
         "Cuisine, sanitaires et buanderie.",
-        "Surfaces, menuiseries et détails.",
-        "Attention particulière aux matériaux (parquet, pierre, carrelage).",
+        "Surfaces et menuiseries.",
+        "Parquet, pierre ou carrelage, selon le sol.",
       ],
     },
     whyGzimmo: sharedWhy,
@@ -575,26 +578,27 @@ export const serviceLandings: ServiceLanding[] = [
   {
     slug: "nettoyage-vitres",
     h1: "Nettoyage de vitres à Fribourg et Vaud",
+    whyHeading: "Devis, produits, zone",
     subtitle:
-      "Des vitres impeccables, sans traces — intérieur et extérieur, pour particuliers et professionnels.",
+      "Vitres intérieures et extérieures accessibles. Logements, commerces et bureaux.",
     metaTitle: "Nettoyage de vitres | Gzimmo, Romont",
     metaDescription:
       "Nettoyage de vitres intérieures et extérieures accessibles. Gzimmo, siège à Romont. Fribourg et Vaud. Devis gratuit.",
     intro:
-      "Vitres intérieures, façades vitrées, baies vitrées — Gzimmo utilise des techniques professionnelles pour un résultat net et durable, sans rayures ni traces.",
+      "Vitres accessibles, cadres et rebords. La hauteur se confirme au devis, selon la configuration.",
     forWho: [
-      { profile: "Particuliers", situation: "Vous souhaitez retrouver une luminosité maximale chez vous." },
-      { profile: "Commerces", situation: "Vos vitrines doivent rester impeccables pour vos clients." },
-      { profile: "Bureaux", situation: "Des baies vitrées propres améliorent le confort des équipes." },
-      { profile: "Régies", situation: "Vous mandatez des nettoyages de parties communes vitrées." },
+      { profile: "Particuliers", situation: "Vitres et baies d'un logement." },
+      { profile: "Commerces", situation: "Vitrines accessibles, en passage ponctuel ou régulier." },
+      { profile: "Bureaux", situation: "Baies vitrées accessibles." },
+      { profile: "Régies", situation: "Parties communes vitrées, selon le contrat." },
     ],
     process: {
       title: "Notre nettoyage de vitres inclut :",
       items: [
         "Vitres intérieures et extérieures accessibles.",
         "Cadres et rebords nettoyés.",
-        "Techniques sans rayures ni traces.",
-        "Accès sécurisé en hauteur selon la configuration.",
+        "Contrôle des traces avant de partir.",
+        "Hauteur selon la configuration, confirmée au devis.",
         "Intervention ponctuelle ou régulière.",
       ],
     },
@@ -610,13 +614,13 @@ export const serviceLandings: ServiceLanding[] = [
     slug: "conciergerie",
     h1: "Conciergerie et nettoyage d'immeubles pour régies et PPE",
     subtitle:
-      "Conciergerie d'immeuble et entretien des parties communes pour régies, gérances et PPE, à Fribourg, dans le canton de Vaud et en Suisse romande.",
+      "Parties communes pour régies, gérances et PPE, à Fribourg et dans le canton de Vaud.",
     metaTitle: "Conciergerie d'immeuble et PPE à Fribourg | Gzimmo",
     absoluteTitle: true,
     metaDescription:
       "Conciergerie d'immeuble pour régies et PPE : entretien des parties communes selon un contrat de conciergerie défini avec vous. Fribourg, Vaud. Réponse sous 24 h.",
     intro:
-      "Vous gérez un immeuble locatif ou une PPE et cherchez une entreprise pour la conciergerie et le nettoyage d'immeuble ? Gzimmo entretient les parties communes pour les régies, les gérances et les copropriétés. Ce qui est fait et à quelle fréquence, nous le fixons avec vous dans un contrat de conciergerie. Nous travaillons surtout dans les cantons de Fribourg et de Vaud, et dans toute la Suisse romande. Vous recevez une réponse à votre demande de devis sous 24 h.",
+      "Entretien des parties communes pour les régies, les gérances et les PPE. Ce qui est fait, et à quelle fréquence, est écrit dans le contrat. Surtout Fribourg et Vaud. Pour une autre commune de Suisse romande, nous disons si nous pouvons venir. Réponse sous 24 h.",
     audienceHeading: "Pour les régies, gérances et PPE",
     sections: [
       {
@@ -626,7 +630,7 @@ export const serviceLandings: ServiceLanding[] = [
       },
       {
         id: "contrat-conciergerie",
-        title: "Un contrat de conciergerie adapté à votre immeuble",
+        title: "Le contrat de conciergerie",
         body: "Le contrat de conciergerie précise les prestations et le rythme des passages, selon la taille de l'immeuble, son usage et vos consignes.",
       },
     ],
@@ -655,7 +659,7 @@ export const serviceLandings: ServiceLanding[] = [
         "Les passages commencent selon le planning convenu.",
       ],
     },
-    whyHeading: "Pourquoi Gzimmo pour votre immeuble ?",
+    whyHeading: "Ce que le contrat fixe",
     whyGzimmo: [
       {
         title: "Plus de 15 ans d'expérience",
@@ -690,7 +694,7 @@ export const serviceLandings: ServiceLanding[] = [
       {
         question: "Dans quelles régions intervenez-vous pour les immeubles ?",
         answer:
-          "Surtout dans les cantons de Fribourg et de Vaud, et dans toute la Suisse romande. Le détail des communes est sur la page zones.",
+          "Surtout dans les cantons de Fribourg et de Vaud. Pour une autre commune de Suisse romande, nous disons si nous pouvons venir. Le détail des communes est sur la page zones.",
       },
       ...getFaqsByIds(["devis-gratuit"]),
     ],

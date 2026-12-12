@@ -22,9 +22,8 @@ export function FinDeBailPriceFaq({
         Prix, devis et garantie d&apos;état des lieux
       </h2>
       <p className="mt-4 max-w-2xl text-muted leading-relaxed">
-        Vous vous demandez le prix d&apos;un nettoyage fin de bail ? Le plus juste est
-        d&apos;en parler au téléphone : nous posons les questions utiles et vous recevez
-        un devis sur mesure.
+        Le prix dépend du logement. Appelez : nous posons les questions utiles
+        et vous recevez un devis gratuit.
       </p>
       <div className="mt-8">
         <FaqList items={finDeBailPriceFaqs} collapseAfter={4} />
